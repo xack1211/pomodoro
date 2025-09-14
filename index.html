@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro Flip Clock</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Pomodoro Flip Clock</h1>
+  <div class="pomodoro-container">
+    <div class="session-type" id="sessionType">Pomodoro</div>
+    <div class="flip-clock" id="flipClock">
+      <div class="flip-card" id="minTens">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">2</div>
+          <div class="flip-card-back">2</div>
+        </div>
+      </div>
+      <div class="flip-card" id="minOnes">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">5</div>
+          <div class="flip-card-back">5</div>
+        </div>
+      </div>
+      <div class="flip-label"></div>
+      <div class="flip-card" id="secTens">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">0</div>
+          <div class="flip-card-back">0</div>
+        </div>
+      </div>
+      <div class="flip-card" id="secOnes">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">0</div>
+          <div class="flip-card-back">0</div>
+        </div>
+      </div>
+      <div class="flip-label"></div>
+    </div>
+    <div class="controls">
+      <button id="startBtn">Start</button>
+      <button id="pauseBtn">Pause</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+    <div class="controls">
+      <button id="pomodoroBtn">Pomodoro</button>
+      <button id="shortBreakBtn">Short Break</button>
+      <button id="longBreakBtn">Long Break</button>
+    </div>
+    <div class="session-stats">
+      <span>Completed Pomodoros: <span id="pomodoroCount">0</span></span>
+    </div>
+    <audio id="alarmSound" src="https://cdn.pixabay.com/audio/2022/07/26/audio_124bfae5b6.mp3" preload="auto"></audio>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
